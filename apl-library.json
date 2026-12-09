@@ -1,20 +1,20 @@
 {
-  "name": "xmldiff",
-  "package": "xmldiff",
-  "version": "1.0.0",
-  "title": "مكتبة xmldiff — مكتبة xmldiff للغة APL للغة APL",
-  "description": "مكتبة xmldiff للغة APL. كلمات عربية للغة APL تلف حزمة xmldiff.",
-  "entry": "xmldiff_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "xmldiff"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "xmldiff"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-xmldiff"
+ "name": "xmldiff",
+ "package": "xmldiff",
+ "version": "1.0.0",
+ "title": "مكتبة xmldiff للغة APL",
+ "description": "مكتبة xmldiff للغة APL. كلمات عربية للغة APL تلف حزمة xmldiff.",
+ "entry": "xmldiff_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "xmldiff"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "xmldiff"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-xmldiff"
 }
