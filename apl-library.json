@@ -3,7 +3,7 @@
  "package": "xmldiff",
  "version": "1.0.0",
  "title": "مكتبة xmldiff للغة APL",
- "description": "مكتبة xmldiff للغة APL. كلمات عربية للغة APL تلف حزمة xmldiff.",
+ "description": "مقارنة ملفات XML وإظهار الفروق بأسماء عربية: الأفعال والتصحيح.",
  "entry": "xmldiff_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
